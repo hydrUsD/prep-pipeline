@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Working folders created by pipeline runs (may contain personal material)
+_prep/

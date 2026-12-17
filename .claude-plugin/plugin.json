@@ -1,0 +1,23 @@
+{
+  "name": "prep-pipeline",
+  "version": "0.4.0",
+  "description": "Guided preparation for exams, interviews, certifications and technical deep dives: four phases with decision gates and quality checks. Skill text is German; it replies in your language.",
+  "author": {
+    "name": "hydrUsD",
+    "url": "https://github.com/hydrUsD"
+  },
+  "homepage": "https://github.com/hydrUsD/prep-pipeline",
+  "repository": "https://github.com/hydrUsD/prep-pipeline",
+  "license": "MIT",
+  "keywords": [
+    "study",
+    "exam-prep",
+    "interview-prep",
+    "learning",
+    "research",
+    "pipeline",
+    "lernen",
+    "klausurvorbereitung",
+    "vorbereitung"
+  ]
+}

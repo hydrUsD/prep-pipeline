@@ -1,0 +1,18 @@
+{
+  "name": "prep-pipeline",
+  "owner": {
+    "name": "hydrUsD",
+    "url": "https://github.com/hydrUsD"
+  },
+  "metadata": {
+    "description": "Marketplace for the prep-pipeline plugin"
+  },
+  "plugins": [
+    {
+      "name": "prep-pipeline",
+      "source": "./",
+      "description": "Guided preparation for exams, interviews, certifications and technical deep dives, in four phases with decision gates and quality checks.",
+      "category": "education"
+    }
+  ]
+}
